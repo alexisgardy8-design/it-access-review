@@ -89,3 +89,12 @@ def test_report_without_findings(settings):
     report = build_markdown_report(findings, data, settings)
     assert "**0 findings**" in report
     assert "### C0" not in report
+
+
+def test_readme_shows_the_computed_figures(audit):
+    readme = (PROJECT_ROOT / "README.md").read_text(encoding="utf-8")
+    assert markdown_results_table(audit["findings"]) in readme
+    figures = compute_key_figures(audit["findings"], audit["data"])
+    for label in ["Accounts in scope", "Active accounts tested", "Findings",
+                  "Critical findings", "Accounts with at least one finding"]:
+        assert f"- {label}: {figures[label]}\n" in readme
