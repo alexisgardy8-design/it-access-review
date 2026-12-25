@@ -1,0 +1,1001 @@
+employee_id,name,department,previous_department,transfer_date,manager_id,hire_date,termination_date,status
+E0001,Nils Urban,Front Office,,,,2023-11-21,,active
+E0002,Pablo Tanaka,Middle Office,,,,2020-06-03,,active
+E0003,Ines Brandt,Back Office,,,,2017-04-04,,active
+E0004,Leo Galli,Treasury,,,,2020-01-10,,active
+E0005,Olga Hoffer,Risk,,,,2015-05-29,,active
+E0006,Leo Duval,Finance,,,,2017-04-23,,active
+E0007,Leo Rossi,Financial Control,,,,2014-11-20,,active
+E0008,Vera Lindt,HR,,,,2024-04-26,,active
+E0009,Mona Ivanov,IT Development,,,,2022-11-14,,active
+E0010,Dario Olsen,IT Operations,,,,2023-12-21,,active
+E0011,Wim Galli,Finance,,,E0006,2017-10-20,,active
+E0012,Vera Tanaka,Front Office,,,E0001,2024-10-04,,active
+E0013,Bruno Keller,Back Office,,,E0003,2022-04-08,,active
+E0014,Elena Sorel,Middle Office,,,E0002,2022-09-12,,active
+E0015,Carla Rossi,Financial Control,,,E0007,2022-09-04,,active
+E0016,Tessa Galli,Treasury,Finance,2025-10-16,E0004,2015-11-18,,active
+E0017,Hugo Keller,IT Development,,,E0009,2016-04-25,,active
+E0018,Elena Tanaka,Front Office,,,E0001,2024-12-19,,active
+E0019,Ines Ekman,Treasury,,,E0004,2023-07-17,,active
+E0020,Sami Ivanov,Front Office,,,E0001,2016-01-17,,active
+E0021,Felix Duval,Back Office,Middle Office,2026-11-06,E0003,2017-08-02,,active
+E0022,Adele Ekman,Risk,,,E0005,2024-10-31,,active
+E0023,Leo Hoffer,Front Office,,,E0001,2018-05-25,,active
+E0024,Katia Abadie,Middle Office,,,E0002,2023-01-17,,active
+E0025,Ines Brandt,Financial Control,Finance,2025-12-15,E0007,2023-07-30,,active
+E0026,Zeno Novak,Risk,,,E0005,2026-11-10,,active
+E0027,Dario Zeller,Middle Office,,,E0002,2024-04-14,,active
+E0028,Pablo Olsen,Finance,,,E0006,2016-04-10,,active
+E0029,Leo Quintana,IT Development,,,E0009,2018-05-05,2025-11-22,terminated
+E0030,Dario Olsen,Front Office,,,E0001,2019-05-08,,active
+E0031,Hugo Tanaka,IT Development,,,E0009,2024-07-06,,active
+E0032,Zeno Vidal,Financial Control,,,E0007,2019-02-25,,active
+E0033,Jonas Olsen,Back Office,,,E0003,2017-10-13,,active
+E0034,Adele Brandt,Front Office,,,E0001,2019-08-18,,active
+E0035,Mona Novak,IT Operations,,,E0010,2017-04-21,,active
+E0036,Dario Perrin,Back Office,,,E0003,2017-01-04,,active
+E0037,Olga Castel,Front Office,,,E0001,2014-11-30,,active
+E0038,Carla Keller,Front Office,,,E0001,2018-03-06,,active
+E0039,Elena Castel,IT Development,,,E0009,2023-08-02,,active
+E0040,Ines Tanaka,Finance,,,E0006,2017-11-24,,active
+E0041,Tessa Rossi,IT Development,,,E0009,2017-01-05,,active
+E0042,Katia Moreau,Financial Control,,,E0007,2018-04-20,2026-06-26,terminated
+E0043,Rania Jansen,Risk,,,E0005,2019-11-29,,active
+E0044,Rania Tanaka,IT Operations,,,E0010,2020-03-04,2026-03-30,terminated
+E0045,Dario Weber,Back Office,,,E0003,2023-09-19,,active
+E0046,Vera Urban,Risk,,,E0005,2015-02-26,,active
+E0047,Sami Zeller,IT Development,,,E0009,2015-04-17,,active
+E0048,Greta Novak,Finance,,,E0006,2019-12-08,2026-07-18,terminated
+E0049,Hugo Novak,IT Development,,,E0009,2021-03-13,,active
+E0050,Olga Moreau,Finance,,,E0006,2020-05-02,,active
+E0051,Zeno Duval,Financial Control,,,E0007,2021-06-29,,active
+E0052,Nils Keller,Front Office,,,E0001,2017-07-16,,active
+E0053,Ines Lindt,Middle Office,,,E0002,2023-04-15,,active
+E0054,Wim Perrin,Back Office,,,E0003,2024-03-31,,active
+E0055,Carla Castel,Front Office,,,E0001,2023-12-15,,active
+E0056,Nils Duval,Middle Office,,,E0002,2016-08-25,,active
+E0057,Zeno Lindt,Middle Office,Front Office,2026-09-17,E0002,2015-11-23,,active
+E0058,Elena Rossi,Back Office,,,E0003,2024-04-29,,active
+E0059,Tessa Rossi,Finance,,,E0006,2018-09-13,,active
+E0060,Katia Vidal,Back Office,,,E0003,2023-08-18,,active
+E0061,Nils Lindt,Back Office,,,E0003,2015-03-15,,active
+E0062,Wim Novak,Back Office,Middle Office,2026-02-21,E0003,2015-04-07,,active
+E0063,Zeno Brandt,Middle Office,,,E0002,2021-10-09,,active
+E0064,Umar Jansen,IT Operations,,,E0010,2021-01-20,,active
+E0065,Dario Sorel,Treasury,Finance,2026-06-23,E0004,2019-04-23,,active
+E0066,Greta Ekman,Treasury,Finance,2026-07-31,E0004,2017-08-20,,active
+E0067,Pablo Hoffer,Middle Office,,,E0002,2015-07-01,,active
+E0068,Dario Lindt,Financial Control,,,E0007,2015-07-09,,active
+E0069,Sami Lindt,Middle Office,,,E0002,2023-09-17,,active
+E0070,Ines Sorel,Back Office,,,E0003,2022-06-18,,active
+E0071,Nils Rossi,IT Operations,,,E0010,2016-05-23,,active
+E0072,Umar Tanaka,Finance,,,E0006,2017-06-06,,active
+E0073,Vera Rossi,Risk,,,E0005,2024-09-14,,active
+E0074,Umar Vidal,Financial Control,,,E0007,2015-09-12,,active
+E0075,Yara Ivanov,IT Development,,,E0009,2024-09-03,2026-05-22,terminated
+E0076,Felix Ivanov,HR,,,E0008,2017-02-12,,active
+E0077,Jonas Keller,Middle Office,,,E0002,2021-01-23,,active
+E0078,Adele Ferrand,Front Office,,,E0001,2015-03-31,,active
+E0079,Elena Sorel,Back Office,,,E0003,2017-08-17,,active
+E0080,Mona Castel,Middle Office,,,E0002,2023-05-29,,active
+E0081,Zeno Urban,Middle Office,,,E0002,2024-08-27,,active
+E0082,Carla Zeller,IT Operations,,,E0010,2019-01-19,,active
+E0083,Greta Moreau,IT Development,,,E0009,2020-04-16,,active
+E0084,Olga Keller,Treasury,Back Office,2026-06-02,E0004,2023-03-27,,active
+E0085,Leo Jansen,Finance,,,E0006,2016-11-27,,active
+E0086,Katia Sorel,Treasury,Back Office,2026-10-30,E0004,2018-04-24,,active
+E0087,Carla Brandt,IT Development,,,E0009,2023-04-03,,active
+E0088,Felix Tanaka,Treasury,,,E0004,2024-06-10,,active
+E0089,Wim Castel,Middle Office,,,E0002,2021-12-12,,active
+E0090,Olga Vidal,Middle Office,,,E0002,2020-03-30,,active
+E0091,Pablo Tanaka,Risk,,,E0005,2020-01-16,2026-06-23,terminated
+E0092,Nils Ivanov,Middle Office,,,E0002,2022-08-01,,active
+E0093,Rania Duval,Finance,,,E0006,2021-02-16,,active
+E0094,Nils Duval,IT Development,,,E0009,2021-10-27,,active
+E0095,Wim Vidal,Back Office,,,E0003,2018-05-07,,active
+E0096,Pablo Quintana,Middle Office,,,E0002,2017-07-08,,active
+E0097,Jonas Brandt,IT Operations,,,E0010,2022-07-11,,active
+E0098,Mona Tanaka,Risk,,,E0005,2024-05-20,,active
+E0099,Adele Galli,Front Office,,,E0001,2021-08-14,,active
+E0100,Greta Ekman,Front Office,,,E0001,2016-06-05,,active
+E0101,Ines Jansen,Front Office,,,E0001,2021-04-27,,active
+E0102,Dario Abadie,Finance,,,E0006,2019-06-03,,active
+E0103,Zeno Novak,Finance,HR,2025-09-13,E0006,2023-01-11,,active
+E0104,Elena Moreau,Treasury,,,E0004,2019-01-10,2026-06-25,terminated
+E0105,Yara Hoffer,Front Office,,,E0001,2019-05-22,,active
+E0106,Sami Vidal,Back Office,,,E0003,2015-12-16,,active
+E0107,Leo Castel,IT Operations,,,E0010,2020-07-18,,active
+E0108,Zeno Brandt,Middle Office,Risk,2026-11-25,E0002,2020-02-09,,active
+E0109,Adele Olsen,IT Operations,,,E0010,2014-09-01,,active
+E0110,Carla Keller,IT Development,,,E0009,2018-07-17,2026-11-30,active
+E0111,Nils Sorel,Front Office,,,E0001,2020-06-18,,active
+E0112,Yara Urban,Financial Control,,,E0007,2020-04-25,,active
+E0113,Jonas Duval,Financial Control,,,E0007,2020-06-15,,active
+E0114,Adele Keller,Risk,,,E0005,2023-01-27,2025-12-12,terminated
+E0115,Umar Olsen,Middle Office,,,E0002,2015-09-02,,active
+E0116,Yara Lindt,Finance,,,E0006,2024-01-05,,active
+E0117,Nils Duval,Front Office,,,E0001,2022-04-09,,active
+E0118,Nils Sorel,Treasury,,,E0004,2020-07-04,,active
+E0119,Rania Castel,Treasury,,,E0004,2020-07-23,,active
+E0120,Jonas Zeller,IT Operations,,,E0010,2021-03-11,2026-04-23,terminated
+E0121,Hugo Keller,IT Development,,,E0009,2016-04-05,,active
+E0122,Felix Castel,Back Office,Middle Office,2025-07-26,E0003,2019-04-11,,active
+E0123,Vera Duval,Risk,,,E0005,2019-01-18,,active
+E0124,Rania Galli,Middle Office,,,E0002,2014-11-03,,active
+E0125,Leo Lindt,IT Development,,,E0009,2016-11-03,,active
+E0126,Vera Ekman,IT Development,,,E0009,2022-05-08,,active
+E0127,Dario Ekman,Back Office,,,E0003,2022-02-16,,active
+E0128,Greta Ferrand,Finance,,,E0006,2018-03-30,,active
+E0129,Elena Urban,Finance,,,E0006,2024-02-26,,active
+E0130,Felix Urban,Front Office,,,E0001,2019-06-17,,active
+E0131,Olga Sorel,HR,,,E0008,2016-06-23,,active
+E0132,Tessa Olsen,Risk,,,E0005,2017-05-12,2026-06-08,terminated
+E0133,Tessa Urban,Finance,HR,2026-11-03,E0006,2017-11-15,,active
+E0134,Umar Keller,Risk,,,E0005,2015-04-23,,active
+E0135,Vera Keller,Front Office,,,E0001,2023-04-22,2027-01-14,active
+E0136,Olga Castel,Back Office,,,E0003,2019-09-28,,active
+E0137,Olga Urban,Front Office,,,E0001,2021-08-08,,active
+E0138,Ines Sorel,IT Operations,,,E0010,2024-05-14,,active
+E0139,Leo Quintana,IT Development,,,E0009,2024-03-02,,active
+E0140,Jonas Olsen,IT Development,,,E0009,2019-12-06,,active
+E0141,Bruno Brandt,Back Office,,,E0003,2020-11-11,,active
+E0142,Jonas Castel,Front Office,,,E0001,2017-10-08,,active
+E0143,Carla Tanaka,IT Development,,,E0009,2018-05-03,,active
+E0144,Rania Moreau,IT Operations,,,E0010,2019-10-23,,active
+E0145,Tessa Rossi,Front Office,,,E0001,2016-02-13,,active
+E0146,Zeno Brandt,Risk,,,E0005,2019-12-15,,active
+E0147,Tessa Urban,Front Office,,,E0001,2022-11-20,,active
+E0148,Katia Tanaka,HR,,,E0008,2019-08-31,2026-06-24,terminated
+E0149,Rania Ekman,Finance,HR,2025-06-06,E0006,2024-04-21,,active
+E0150,Olga Duval,Front Office,,,E0001,2015-11-27,,active
+E0151,Katia Weber,Middle Office,Risk,2025-07-04,E0002,2024-01-20,,active
+E0152,Rania Urban,Risk,,,E0005,2023-01-24,,active
+E0153,Bruno Hoffer,Back Office,Middle Office,2025-10-01,E0003,2017-01-23,,active
+E0154,Olga Olsen,IT Development,,,E0009,2019-02-14,,active
+E0155,Rania Tanaka,Treasury,,,E0004,2023-03-21,,active
+E0156,Leo Lindt,Middle Office,,,E0002,2014-09-15,,active
+E0157,Jonas Moreau,Middle Office,Risk,2025-11-22,E0002,2020-05-31,,active
+E0158,Katia Vidal,Financial Control,,,E0007,2018-04-18,,active
+E0159,Bruno Urban,Back Office,Middle Office,2025-09-03,E0003,2017-09-27,,active
+E0160,Katia Castel,Back Office,,,E0003,2021-04-20,,active
+E0161,Dario Rossi,IT Operations,,,E0010,2017-05-23,,active
+E0162,Mona Jansen,Treasury,Finance,2026-10-30,E0004,2022-03-04,,active
+E0163,Zeno Vidal,Treasury,,,E0004,2014-11-01,,active
+E0164,Umar Ekman,Risk,,,E0005,2021-04-05,,active
+E0165,Carla Sorel,Front Office,,,E0001,2017-07-22,,active
+E0166,Elena Lindt,Middle Office,,,E0002,2021-07-09,,active
+E0167,Vera Weber,Back Office,,,E0003,2017-07-28,,active
+E0168,Mona Ekman,Finance,,,E0006,2018-04-29,,active
+E0169,Yara Castel,Middle Office,,,E0002,2021-07-11,,active
+E0170,Sami Moreau,Middle Office,,,E0002,2017-10-13,2027-01-29,active
+E0171,Katia Ekman,Front Office,,,E0001,2026-11-10,,active
+E0172,Yara Zeller,Finance,,,E0006,2017-04-24,,active
+E0173,Rania Castel,Middle Office,,,E0002,2017-10-02,,active
+E0174,Wim Novak,IT Development,,,E0009,2019-04-19,,active
+E0175,Leo Abadie,IT Development,,,E0009,2020-12-06,,active
+E0176,Jonas Ferrand,Front Office,,,E0001,2022-08-06,,active
+E0177,Katia Perrin,Middle Office,,,E0002,2022-11-05,,active
+E0178,Hugo Ekman,Finance,,,E0006,2023-04-06,,active
+E0179,Carla Jansen,Middle Office,,,E0002,2015-07-13,,active
+E0180,Dario Quintana,Front Office,,,E0001,2016-05-09,,active
+E0181,Sami Zeller,IT Operations,,,E0010,2015-02-02,,active
+E0182,Rania Brandt,Finance,,,E0006,2017-07-29,,active
+E0183,Katia Tanaka,Risk,,,E0005,2023-07-13,,active
+E0184,Umar Moreau,HR,,,E0008,2023-04-09,,active
+E0185,Felix Ferrand,IT Development,,,E0009,2015-09-04,,active
+E0186,Yara Tanaka,Middle Office,,,E0002,2015-12-05,,active
+E0187,Felix Zeller,Front Office,,,E0001,2020-02-03,,active
+E0188,Bruno Novak,Treasury,,,E0004,2020-11-29,,active
+E0189,Wim Zeller,Treasury,,,E0004,2022-05-03,,active
+E0190,Olga Tanaka,Treasury,,,E0004,2021-10-20,,active
+E0191,Zeno Olsen,Financial Control,,,E0007,2022-05-17,,active
+E0192,Sami Hoffer,Financial Control,Finance,2026-04-02,E0007,2021-07-12,,active
+E0193,Pablo Galli,IT Operations,,,E0010,2020-11-15,,active
+E0194,Wim Sorel,Front Office,,,E0001,2020-01-22,,active
+E0195,Olga Jansen,Back Office,,,E0003,2016-04-09,,active
+E0196,Mona Quintana,Back Office,,,E0003,2019-01-31,,active
+E0197,Nils Ferrand,IT Development,,,E0009,2015-11-03,,active
+E0198,Greta Tanaka,Back Office,Middle Office,2026-05-09,E0003,2023-06-13,,active
+E0199,Ines Brandt,Middle Office,,,E0002,2017-10-22,,active
+E0200,Pablo Lindt,Treasury,,,E0004,2018-10-12,,active
+E0201,Dario Weber,Treasury,,,E0004,2015-07-07,,active
+E0202,Rania Duval,Back Office,,,E0003,2021-10-20,,active
+E0203,Carla Ferrand,Middle Office,,,E0002,2021-12-09,,active
+E0204,Olga Quintana,IT Operations,,,E0010,2023-05-07,,active
+E0205,Nils Castel,Treasury,,,E0004,2014-10-15,,active
+E0206,Hugo Olsen,IT Development,,,E0009,2015-01-29,,active
+E0207,Leo Abadie,Risk,,,E0005,2020-05-06,,active
+E0208,Bruno Moreau,Front Office,,,E0001,2019-05-15,,active
+E0209,Leo Hoffer,IT Operations,,,E0010,2020-09-01,,active
+E0210,Carla Lindt,IT Development,,,E0009,2022-06-25,,active
+E0211,Adele Keller,IT Operations,,,E0010,2023-11-21,,active
+E0212,Yara Urban,IT Operations,,,E0010,2021-03-28,,active
+E0213,Elena Ekman,IT Development,,,E0009,2024-07-27,,active
+E0214,Jonas Perrin,Middle Office,,,E0002,2017-03-11,,active
+E0215,Elena Weber,Risk,,,E0005,2019-09-27,,active
+E0216,Olga Tanaka,Middle Office,,,E0002,2024-12-09,,active
+E0217,Carla Abadie,Back Office,,,E0003,2022-02-16,,active
+E0218,Greta Ekman,Front Office,,,E0001,2018-11-05,,active
+E0219,Zeno Tanaka,Back Office,,,E0003,2019-01-30,,active
+E0220,Nils Duval,IT Operations,,,E0010,2016-04-17,,active
+E0221,Jonas Hoffer,Middle Office,,,E0002,2021-08-15,,active
+E0222,Dario Brandt,Finance,HR,2026-04-19,E0006,2022-04-29,,active
+E0223,Nils Urban,Treasury,,,E0004,2016-02-05,,active
+E0224,Umar Olsen,Treasury,,,E0004,2024-04-17,,active
+E0225,Dario Perrin,IT Operations,,,E0010,2018-04-22,,active
+E0226,Sami Abadie,IT Operations,,,E0010,2017-11-29,,active
+E0227,Rania Sorel,Risk,,,E0005,2022-04-15,,active
+E0228,Yara Ekman,Financial Control,,,E0007,2021-09-24,,active
+E0229,Nils Abadie,Front Office,,,E0001,2018-02-07,,active
+E0230,Leo Hoffer,Back Office,,,E0003,2018-08-07,,active
+E0231,Nils Ferrand,IT Operations,,,E0010,2017-07-19,,active
+E0232,Wim Castel,Finance,,,E0006,2019-02-16,2026-07-02,terminated
+E0233,Leo Castel,Middle Office,Risk,2026-06-16,E0002,2019-02-06,,active
+E0234,Sami Quintana,Financial Control,,,E0007,2016-03-06,,active
+E0235,Rania Rossi,Front Office,,,E0001,2024-10-08,,active
+E0236,Mona Perrin,Treasury,Finance,2026-11-06,E0004,2024-07-05,,active
+E0237,Vera Moreau,Risk,,,E0005,2020-10-23,,active
+E0238,Ines Zeller,IT Development,,,E0009,2024-10-25,,active
+E0239,Leo Castel,Front Office,,,E0001,2021-02-17,,active
+E0240,Hugo Zeller,IT Operations,,,E0010,2017-08-18,,active
+E0241,Vera Duval,Front Office,,,E0001,2016-05-06,,active
+E0242,Tessa Zeller,Middle Office,,,E0002,2016-07-06,,active
+E0243,Katia Ekman,Finance,,,E0006,2024-07-02,,active
+E0244,Leo Rossi,Finance,,,E0006,2021-03-15,,active
+E0245,Vera Ferrand,Middle Office,,,E0002,2015-09-08,,active
+E0246,Wim Olsen,Front Office,,,E0001,2017-03-14,,active
+E0247,Pablo Urban,IT Development,,,E0009,2022-12-15,,active
+E0248,Elena Castel,Middle Office,,,E0002,2016-12-20,,active
+E0249,Olga Brandt,Finance,,,E0006,2021-09-16,,active
+E0250,Greta Brandt,Finance,,,E0006,2016-02-16,,active
+E0251,Greta Brandt,Treasury,,,E0004,2021-06-17,,active
+E0252,Jonas Quintana,Finance,,,E0006,2020-07-13,,active
+E0253,Sami Perrin,Risk,,,E0005,2022-02-27,,active
+E0254,Bruno Urban,IT Operations,,,E0010,2022-11-09,,active
+E0255,Jonas Lindt,Middle Office,,,E0002,2015-05-01,,active
+E0256,Bruno Urban,Financial Control,,,E0007,2021-04-11,,active
+E0257,Ines Duval,Middle Office,,,E0002,2016-01-13,,active
+E0258,Leo Novak,Back Office,,,E0003,2015-01-09,,active
+E0259,Mona Zeller,Finance,,,E0006,2020-01-25,,active
+E0260,Mona Keller,Back Office,,,E0003,2022-11-26,,active
+E0261,Pablo Weber,Back Office,,,E0003,2019-06-03,,active
+E0262,Leo Quintana,HR,,,E0008,2022-01-03,,active
+E0263,Carla Zeller,Front Office,,,E0001,2020-03-28,,active
+E0264,Carla Novak,Treasury,,,E0004,2018-03-30,,active
+E0265,Felix Rossi,IT Operations,,,E0010,2021-09-14,,active
+E0266,Katia Duval,IT Operations,,,E0010,2024-02-07,2025-04-15,terminated
+E0267,Katia Vidal,Front Office,,,E0001,2021-09-07,,active
+E0268,Jonas Olsen,Middle Office,,,E0002,2018-03-29,,active
+E0269,Yara Novak,Middle Office,,,E0002,2023-02-17,,active
+E0270,Yara Olsen,IT Operations,,,E0010,2021-01-21,,active
+E0271,Olga Brandt,IT Development,,,E0009,2016-11-05,,active
+E0272,Leo Tanaka,IT Development,,,E0009,2020-02-14,,active
+E0273,Ines Urban,Back Office,,,E0003,2016-02-15,,active
+E0274,Bruno Castel,Front Office,,,E0001,2017-06-21,,active
+E0275,Vera Moreau,IT Development,,,E0009,2020-12-03,,active
+E0276,Rania Zeller,Financial Control,,,E0007,2017-05-19,,active
+E0277,Felix Abadie,Treasury,Finance,2026-05-03,E0004,2023-05-26,,active
+E0278,Umar Vidal,IT Operations,,,E0010,2016-03-27,,active
+E0279,Olga Brandt,Finance,,,E0006,2023-08-01,,active
+E0280,Carla Hoffer,Front Office,,,E0001,2016-04-08,,active
+E0281,Vera Lindt,IT Development,,,E0009,2020-12-08,,active
+E0282,Mona Sorel,Back Office,,,E0003,2024-08-20,,active
+E0283,Umar Ekman,Finance,,,E0006,2017-05-20,,active
+E0284,Olga Lindt,IT Operations,,,E0010,2020-10-29,,active
+E0285,Olga Castel,Front Office,,,E0001,2018-07-25,,active
+E0286,Elena Quintana,Front Office,,,E0001,2020-11-18,,active
+E0287,Mona Keller,Front Office,,,E0001,2017-09-18,,active
+E0288,Ines Hoffer,Risk,,,E0005,2023-09-23,,active
+E0289,Adele Zeller,Back Office,,,E0003,2022-11-29,2026-04-23,terminated
+E0290,Pablo Quintana,Finance,,,E0006,2020-08-28,,active
+E0291,Sami Duval,Financial Control,,,E0007,2022-01-23,,active
+E0292,Ines Weber,Middle Office,,,E0002,2019-12-30,,active
+E0293,Greta Tanaka,Finance,,,E0006,2021-10-18,,active
+E0294,Yara Perrin,Middle Office,,,E0002,2022-10-03,,active
+E0295,Dario Ekman,Middle Office,Risk,2025-11-24,E0002,2015-06-08,,active
+E0296,Carla Olsen,IT Development,,,E0009,2023-01-23,,active
+E0297,Yara Olsen,IT Development,,,E0009,2024-01-06,,active
+E0298,Wim Keller,Front Office,,,E0001,2017-07-05,,active
+E0299,Leo Weber,Treasury,,,E0004,2024-04-09,,active
+E0300,Sami Rossi,Back Office,,,E0003,2021-09-28,,active
+E0301,Jonas Ferrand,Front Office,,,E0001,2017-01-06,,active
+E0302,Yara Weber,HR,,,E0008,2017-11-05,,active
+E0303,Felix Lindt,Finance,,,E0006,2019-04-18,,active
+E0304,Hugo Duval,Middle Office,,,E0002,2022-09-29,,active
+E0305,Elena Hoffer,Financial Control,,,E0007,2016-02-19,,active
+E0306,Pablo Abadie,Risk,,,E0005,2020-12-13,,active
+E0307,Sami Sorel,Treasury,,,E0004,2020-11-10,,active
+E0308,Olga Rossi,Front Office,,,E0001,2023-07-18,2026-07-30,terminated
+E0309,Umar Castel,Front Office,,,E0001,2024-04-05,,active
+E0310,Jonas Moreau,IT Development,,,E0009,2016-12-16,,active
+E0311,Zeno Perrin,IT Development,,,E0009,2019-02-07,,active
+E0312,Nils Novak,Risk,,,E0005,2015-10-07,,active
+E0313,Tessa Castel,IT Development,,,E0009,2023-08-05,,active
+E0314,Katia Urban,Finance,,,E0006,2024-03-02,,active
+E0315,Olga Olsen,Front Office,,,E0001,2017-05-16,,active
+E0316,Rania Lindt,Front Office,,,E0001,2023-07-24,,active
+E0317,Sami Urban,Back Office,,,E0003,2018-05-29,,active
+E0318,Felix Ekman,IT Development,,,E0009,2020-02-23,,active
+E0319,Rania Brandt,Finance,HR,2026-03-21,E0006,2015-09-04,,active
+E0320,Dario Quintana,IT Development,,,E0009,2023-04-14,,active
+E0321,Jonas Ferrand,IT Development,,,E0009,2023-03-08,,active
+E0322,Katia Weber,Middle Office,,,E0002,2022-06-21,,active
+E0323,Leo Quintana,Middle Office,,,E0002,2014-12-18,,active
+E0324,Jonas Castel,Front Office,,,E0001,2022-03-10,2026-09-23,terminated
+E0325,Greta Urban,HR,,,E0008,2018-10-27,,active
+E0326,Ines Ekman,IT Development,,,E0009,2017-12-27,,active
+E0327,Jonas Tanaka,Back Office,,,E0003,2019-01-06,,active
+E0328,Carla Quintana,Finance,,,E0006,2017-10-23,,active
+E0329,Felix Sorel,Front Office,,,E0001,2018-06-27,,active
+E0330,Elena Ferrand,IT Operations,,,E0010,2017-08-11,,active
+E0331,Umar Zeller,IT Development,,,E0009,2014-11-19,,active
+E0332,Umar Keller,IT Operations,,,E0010,2015-07-20,,active
+E0333,Tessa Brandt,IT Development,,,E0009,2015-09-29,,active
+E0334,Adele Castel,IT Development,,,E0009,2024-06-27,,active
+E0335,Vera Sorel,Front Office,,,E0001,2022-01-11,,active
+E0336,Vera Galli,Financial Control,,,E0007,2016-05-25,,active
+E0337,Tessa Novak,Back Office,,,E0003,2018-01-25,,active
+E0338,Vera Abadie,IT Operations,,,E0010,2019-06-01,,active
+E0339,Vera Rossi,IT Development,,,E0009,2021-10-01,,active
+E0340,Vera Jansen,IT Development,,,E0009,2019-08-01,,active
+E0341,Hugo Vidal,IT Development,,,E0009,2020-06-11,,active
+E0342,Jonas Olsen,Middle Office,,,E0002,2024-03-07,,active
+E0343,Yara Brandt,Finance,HR,2026-08-25,E0006,2023-03-24,,active
+E0344,Olga Novak,Front Office,,,E0001,2019-07-27,,active
+E0345,Olga Galli,IT Development,,,E0009,2021-03-08,,active
+E0346,Umar Ekman,IT Development,,,E0009,2021-06-29,2026-10-25,terminated
+E0347,Yara Keller,Middle Office,,,E0002,2016-10-06,,active
+E0348,Leo Moreau,IT Development,,,E0009,2023-07-14,,active
+E0349,Leo Quintana,Treasury,,,E0004,2018-09-13,,active
+E0350,Dario Keller,Back Office,,,E0003,2022-04-15,,active
+E0351,Olga Duval,HR,,,E0008,2021-12-31,,active
+E0352,Olga Hoffer,Middle Office,,,E0002,2023-06-02,,active
+E0353,Dario Brandt,Front Office,,,E0001,2021-09-29,,active
+E0354,Mona Tanaka,Back Office,Middle Office,2026-03-01,E0003,2020-04-23,,active
+E0355,Hugo Ferrand,Back Office,,,E0003,2015-11-16,,active
+E0356,Katia Sorel,IT Development,,,E0009,2016-11-29,,active
+E0357,Katia Galli,IT Operations,,,E0010,2016-06-10,,active
+E0358,Felix Perrin,Back Office,,,E0003,2019-03-24,,active
+E0359,Olga Perrin,Finance,,,E0006,2015-02-21,,active
+E0360,Jonas Perrin,Back Office,,,E0003,2024-09-27,,active
+E0361,Carla Moreau,IT Operations,,,E0010,2019-05-01,,active
+E0362,Olga Hoffer,Risk,,,E0005,2022-08-02,,active
+E0363,Tessa Lindt,IT Operations,,,E0010,2024-06-14,,active
+E0364,Bruno Jansen,Front Office,,,E0001,2019-06-13,,active
+E0365,Umar Urban,IT Operations,,,E0010,2017-06-16,,active
+E0366,Pablo Jansen,Back Office,Middle Office,2026-01-13,E0003,2018-12-24,,active
+E0367,Adele Duval,IT Operations,,,E0010,2020-03-01,,active
+E0368,Elena Ivanov,Middle Office,,,E0002,2016-11-03,,active
+E0369,Leo Moreau,Front Office,,,E0001,2020-11-23,2026-10-14,terminated
+E0370,Bruno Moreau,Treasury,,,E0004,2024-06-04,,active
+E0371,Tessa Rossi,Financial Control,,,E0007,2022-10-25,,active
+E0372,Leo Rossi,Back Office,,,E0003,2021-10-05,,active
+E0373,Carla Moreau,Finance,,,E0006,2019-05-06,,active
+E0374,Olga Rossi,Risk,,,E0005,2021-11-11,,active
+E0375,Umar Vidal,Back Office,,,E0003,2018-02-23,2026-01-13,terminated
+E0376,Dario Ekman,Finance,,,E0006,2023-11-30,,active
+E0377,Mona Lindt,Back Office,Middle Office,2026-10-30,E0003,2016-02-01,,active
+E0378,Katia Rossi,Financial Control,,,E0007,2020-11-24,,active
+E0379,Elena Galli,Front Office,,,E0001,2018-03-30,,active
+E0380,Rania Moreau,IT Operations,,,E0010,2019-05-23,,active
+E0381,Bruno Brandt,Risk,,,E0005,2024-07-24,,active
+E0382,Elena Weber,Financial Control,,,E0007,2021-04-06,,active
+E0383,Pablo Quintana,Financial Control,,,E0007,2019-11-16,,active
+E0384,Elena Tanaka,Finance,,,E0006,2014-12-25,,active
+E0385,Rania Ekman,Back Office,,,E0003,2021-04-27,,active
+E0386,Umar Keller,Front Office,,,E0001,2023-03-06,,active
+E0387,Mona Tanaka,Finance,,,E0006,2016-09-15,,active
+E0388,Jonas Sorel,Back Office,,,E0003,2021-03-24,,active
+E0389,Rania Quintana,Back Office,,,E0003,2019-01-11,,active
+E0390,Pablo Weber,IT Development,,,E0009,2018-09-08,2026-06-27,terminated
+E0391,Jonas Perrin,Financial Control,,,E0007,2015-11-07,,active
+E0392,Adele Lindt,Back Office,,,E0003,2021-04-14,,active
+E0393,Wim Duval,Back Office,,,E0003,2020-04-29,,active
+E0394,Tessa Jansen,Back Office,,,E0003,2016-01-24,,active
+E0395,Zeno Weber,Back Office,,,E0003,2017-12-10,,active
+E0396,Adele Tanaka,Back Office,,,E0003,2019-09-05,,active
+E0397,Ines Urban,Front Office,,,E0001,2016-03-21,2025-11-04,terminated
+E0398,Tessa Sorel,Treasury,,,E0004,2022-06-12,,active
+E0399,Zeno Brandt,IT Operations,,,E0010,2018-06-15,,active
+E0400,Pablo Ferrand,Finance,,,E0006,2019-02-13,,active
+E0401,Vera Zeller,IT Development,,,E0009,2018-01-18,,active
+E0402,Mona Ekman,Treasury,Finance,2026-06-15,E0004,2015-10-14,,active
+E0403,Wim Hoffer,Back Office,,,E0003,2024-08-23,,active
+E0404,Tessa Weber,Middle Office,Risk,2026-09-28,E0002,2023-10-07,,active
+E0405,Greta Abadie,Front Office,,,E0001,2020-01-20,2025-12-22,terminated
+E0406,Katia Novak,Back Office,,,E0003,2023-04-20,,active
+E0407,Nils Weber,Treasury,,,E0004,2022-09-17,2025-10-21,terminated
+E0408,Nils Quintana,Finance,,,E0006,2016-04-22,,active
+E0409,Umar Perrin,Finance,,,E0006,2015-03-18,,active
+E0410,Zeno Zeller,Treasury,,,E0004,2024-04-19,,active
+E0411,Yara Ekman,Treasury,,,E0004,2019-03-08,,active
+E0412,Greta Rossi,Middle Office,,,E0002,2021-05-09,,active
+E0413,Wim Perrin,Risk,,,E0005,2019-02-08,,active
+E0414,Mona Keller,IT Development,,,E0009,2023-01-21,,active
+E0415,Olga Rossi,Finance,HR,2026-04-16,E0006,2021-02-27,,active
+E0416,Sami Lindt,Middle Office,,,E0002,2017-06-02,,active
+E0417,Zeno Vidal,Front Office,,,E0001,2017-10-14,,active
+E0418,Yara Ivanov,Risk,,,E0005,2018-02-27,,active
+E0419,Pablo Galli,Finance,,,E0006,2022-03-27,,active
+E0420,Ines Rossi,Back Office,,,E0003,2021-08-26,2025-08-20,terminated
+E0421,Hugo Jansen,IT Development,,,E0009,2016-05-08,2026-05-19,terminated
+E0422,Jonas Weber,HR,,,E0008,2022-09-03,,active
+E0423,Yara Weber,Finance,,,E0006,2019-07-08,2025-12-09,terminated
+E0424,Katia Perrin,Middle Office,,,E0002,2021-02-01,,active
+E0425,Sami Zeller,Middle Office,,,E0002,2021-12-06,,active
+E0426,Jonas Duval,Front Office,,,E0001,2018-07-27,,active
+E0427,Wim Rossi,Middle Office,,,E0002,2020-09-27,,active
+E0428,Mona Lindt,Risk,,,E0005,2016-04-30,2026-07-21,terminated
+E0429,Elena Jansen,IT Development,,,E0009,2024-07-11,,active
+E0430,Jonas Weber,Front Office,,,E0001,2024-02-11,,active
+E0431,Leo Olsen,Treasury,,,E0004,2017-08-23,,active
+E0432,Ines Zeller,Finance,,,E0006,2019-08-17,,active
+E0433,Greta Galli,Middle Office,,,E0002,2015-09-18,,active
+E0434,Sami Ivanov,Financial Control,,,E0007,2018-09-11,,active
+E0435,Yara Ivanov,Risk,,,E0005,2023-06-17,,active
+E0436,Dario Tanaka,Back Office,Middle Office,2025-10-30,E0003,2016-09-09,,active
+E0437,Tessa Hoffer,Treasury,Finance,2026-04-10,E0004,2022-04-12,,active
+E0438,Bruno Vidal,Front Office,,,E0001,2014-11-06,,active
+E0439,Rania Hoffer,Finance,HR,2026-10-31,E0006,2017-11-04,,active
+E0440,Hugo Brandt,HR,,,E0008,2023-11-16,,active
+E0441,Nils Keller,Front Office,,,E0001,2016-12-14,,active
+E0442,Pablo Duval,Treasury,,,E0004,2017-05-11,,active
+E0443,Elena Abadie,Middle Office,,,E0002,2018-10-29,,active
+E0444,Felix Novak,IT Operations,,,E0010,2017-09-04,,active
+E0445,Pablo Perrin,Risk,,,E0005,2017-09-14,,active
+E0446,Greta Jansen,Front Office,,,E0001,2021-05-25,,active
+E0447,Jonas Urban,Middle Office,,,E0002,2024-05-02,,active
+E0448,Carla Urban,IT Development,,,E0009,2018-07-24,,active
+E0449,Hugo Rossi,Treasury,,,E0004,2016-09-18,,active
+E0450,Zeno Brandt,IT Development,,,E0009,2014-10-04,,active
+E0451,Felix Novak,Finance,,,E0006,2015-02-08,,active
+E0452,Felix Brandt,IT Operations,,,E0010,2015-08-15,,active
+E0453,Mona Perrin,Finance,,,E0006,2022-11-28,,active
+E0454,Zeno Jansen,IT Operations,,,E0010,2015-03-02,,active
+E0455,Bruno Abadie,IT Development,,,E0009,2021-08-26,,active
+E0456,Tessa Tanaka,Treasury,Finance,2025-04-18,E0004,2023-10-18,,active
+E0457,Katia Jansen,Financial Control,,,E0007,2019-11-26,,active
+E0458,Vera Rossi,Risk,,,E0005,2019-02-13,,active
+E0459,Pablo Ekman,IT Development,,,E0009,2015-06-16,,active
+E0460,Rania Olsen,Risk,,,E0005,2021-12-09,2026-06-22,terminated
+E0461,Greta Duval,IT Development,,,E0009,2021-04-16,,active
+E0462,Felix Zeller,Financial Control,,,E0007,2019-11-08,,active
+E0463,Vera Ivanov,Risk,,,E0005,2016-12-09,2026-09-03,terminated
+E0464,Felix Abadie,Middle Office,,,E0002,2016-09-26,,active
+E0465,Katia Jansen,Back Office,Middle Office,2026-02-02,E0003,2018-08-19,,active
+E0466,Wim Galli,Finance,,,E0006,2023-01-12,,active
+E0467,Umar Urban,HR,,,E0008,2014-12-09,,active
+E0468,Mona Novak,Risk,,,E0005,2019-03-22,,active
+E0469,Katia Castel,Finance,,,E0006,2020-07-03,,active
+E0470,Wim Duval,Back Office,,,E0003,2022-12-05,,active
+E0471,Elena Perrin,Front Office,,,E0001,2021-05-15,,active
+E0472,Hugo Abadie,Back Office,,,E0003,2022-01-27,,active
+E0473,Mona Hoffer,Back Office,,,E0003,2019-12-28,,active
+E0474,Ines Keller,Back Office,,,E0003,2021-08-12,,active
+E0475,Tessa Zeller,Risk,,,E0005,2018-07-29,,active
+E0476,Adele Ivanov,Front Office,,,E0001,2017-09-01,,active
+E0477,Leo Weber,Middle Office,,,E0002,2022-05-08,2026-05-17,terminated
+E0478,Bruno Vidal,Financial Control,,,E0007,2023-09-03,,active
+E0479,Olga Jansen,Financial Control,,,E0007,2023-03-17,,active
+E0480,Mona Vidal,Front Office,,,E0001,2019-05-13,,active
+E0481,Yara Jansen,Back Office,,,E0003,2017-04-04,,active
+E0482,Dario Urban,Risk,,,E0005,2014-09-22,,active
+E0483,Jonas Lindt,Treasury,,,E0004,2018-02-08,,active
+E0484,Hugo Hoffer,Middle Office,,,E0002,2023-07-02,,active
+E0485,Pablo Ekman,Treasury,,,E0004,2019-11-24,,active
+E0486,Zeno Tanaka,IT Development,,,E0009,2020-10-22,,active
+E0487,Nils Weber,Finance,,,E0006,2018-11-03,,active
+E0488,Pablo Rossi,Financial Control,,,E0007,2016-01-03,,active
+E0489,Wim Galli,IT Development,,,E0009,2016-06-15,,active
+E0490,Hugo Vidal,HR,,,E0008,2016-07-14,,active
+E0491,Umar Castel,Back Office,,,E0003,2019-02-08,,active
+E0492,Olga Quintana,Front Office,,,E0001,2026-11-10,,active
+E0493,Leo Castel,Back Office,,,E0003,2014-09-17,,active
+E0494,Tessa Duval,Finance,HR,2025-09-10,E0006,2024-04-22,,active
+E0495,Sami Quintana,IT Development,,,E0009,2022-09-24,,active
+E0496,Tessa Rossi,IT Operations,,,E0010,2023-04-27,,active
+E0497,Felix Keller,Treasury,,,E0004,2015-06-02,,active
+E0498,Rania Olsen,Financial Control,,,E0007,2023-09-11,,active
+E0499,Wim Galli,Middle Office,Risk,2025-07-10,E0002,2016-12-16,,active
+E0500,Tessa Perrin,Finance,,,E0006,2023-12-24,,active
+E0501,Rania Olsen,Middle Office,,,E0002,2015-12-06,,active
+E0502,Bruno Olsen,Middle Office,,,E0002,2023-07-09,,active
+E0503,Rania Novak,Treasury,,,E0004,2019-11-16,,active
+E0504,Tessa Brandt,Front Office,,,E0001,2018-09-25,,active
+E0505,Olga Vidal,Back Office,,,E0003,2015-12-13,,active
+E0506,Jonas Zeller,Finance,,,E0006,2024-10-02,2026-10-27,terminated
+E0507,Mona Ivanov,Back Office,,,E0003,2015-11-04,,active
+E0508,Adele Zeller,Middle Office,,,E0002,2022-07-22,,active
+E0509,Tessa Castel,Treasury,,,E0004,2024-06-28,2025-04-24,terminated
+E0510,Nils Lindt,Front Office,,,E0001,2017-02-22,,active
+E0511,Carla Rossi,Finance,,,E0006,2024-04-28,,active
+E0512,Carla Perrin,Front Office,,,E0001,2024-08-23,,active
+E0513,Jonas Novak,Back Office,,,E0003,2022-12-24,,active
+E0514,Elena Urban,Risk,,,E0005,2016-10-26,,active
+E0515,Vera Novak,Front Office,,,E0001,2020-10-19,,active
+E0516,Mona Olsen,Finance,,,E0006,2015-04-01,,active
+E0517,Mona Moreau,Front Office,,,E0001,2024-02-06,,active
+E0518,Wim Vidal,Treasury,,,E0004,2015-03-11,,active
+E0519,Sami Ekman,Front Office,,,E0001,2017-09-02,2026-07-30,terminated
+E0520,Leo Duval,Back Office,,,E0003,2022-12-30,,active
+E0521,Sami Moreau,Middle Office,,,E0002,2019-01-25,,active
+E0522,Elena Zeller,Back Office,,,E0003,2022-07-02,,active
+E0523,Adele Abadie,HR,,,E0008,2021-08-26,,active
+E0524,Olga Vidal,Back Office,,,E0003,2016-12-07,,active
+E0525,Sami Novak,Finance,HR,2025-11-02,E0006,2019-01-13,,active
+E0526,Mona Hoffer,IT Development,,,E0009,2022-03-23,,active
+E0527,Olga Lindt,Middle Office,,,E0002,2023-04-05,,active
+E0528,Ines Galli,Front Office,,,E0001,2015-03-09,,active
+E0529,Zeno Duval,Front Office,,,E0001,2024-08-21,,active
+E0530,Wim Novak,Risk,,,E0005,2018-02-07,,active
+E0531,Adele Hoffer,IT Operations,,,E0010,2022-09-08,,active
+E0532,Carla Duval,Back Office,,,E0003,2018-05-04,,active
+E0533,Bruno Olsen,Finance,,,E0006,2018-04-18,,active
+E0534,Wim Weber,HR,,,E0008,2015-03-21,,active
+E0535,Bruno Hoffer,Finance,,,E0006,2016-09-10,,active
+E0536,Bruno Moreau,HR,,,E0008,2020-01-29,,active
+E0537,Hugo Rossi,IT Operations,,,E0010,2022-07-25,,active
+E0538,Bruno Ekman,Middle Office,,,E0002,2019-05-08,2026-12-30,active
+E0539,Jonas Hoffer,Front Office,,,E0001,2015-11-07,,active
+E0540,Zeno Sorel,Front Office,,,E0001,2021-06-03,,active
+E0541,Tessa Tanaka,Front Office,,,E0001,2016-05-02,,active
+E0542,Wim Keller,Finance,,,E0006,2022-05-05,,active
+E0543,Jonas Ekman,Risk,,,E0005,2017-08-05,,active
+E0544,Rania Hoffer,Back Office,Middle Office,2025-12-25,E0003,2020-05-12,,active
+E0545,Jonas Ivanov,Financial Control,,,E0007,2024-04-25,,active
+E0546,Sami Sorel,HR,,,E0008,2015-02-18,,active
+E0547,Zeno Ferrand,Back Office,Middle Office,2026-04-15,E0003,2017-12-23,,active
+E0548,Wim Novak,Finance,,,E0006,2018-10-07,,active
+E0549,Pablo Brandt,Financial Control,,,E0007,2021-02-19,,active
+E0550,Vera Vidal,Front Office,,,E0001,2020-09-21,,active
+E0551,Rania Keller,IT Development,,,E0009,2017-03-10,,active
+E0552,Nils Novak,IT Operations,,,E0010,2023-04-29,2026-05-23,terminated
+E0553,Jonas Moreau,Front Office,,,E0001,2022-12-08,,active
+E0554,Sami Perrin,Front Office,,,E0001,2022-04-18,,active
+E0555,Hugo Jansen,Back Office,,,E0003,2015-05-20,,active
+E0556,Yara Ekman,Finance,,,E0006,2015-12-18,,active
+E0557,Olga Brandt,IT Operations,,,E0010,2018-09-10,,active
+E0558,Nils Novak,Back Office,,,E0003,2018-10-01,,active
+E0559,Rania Ekman,Financial Control,,,E0007,2020-08-23,,active
+E0560,Hugo Ivanov,Front Office,,,E0001,2022-09-20,,active
+E0561,Katia Urban,Financial Control,,,E0007,2024-02-11,,active
+E0562,Olga Lindt,Finance,,,E0006,2023-12-18,,active
+E0563,Sami Zeller,Front Office,,,E0001,2015-09-12,,active
+E0564,Greta Brandt,HR,,,E0008,2021-12-27,,active
+E0565,Mona Vidal,IT Development,,,E0009,2018-03-20,,active
+E0566,Umar Brandt,Finance,,,E0006,2015-03-15,,active
+E0567,Carla Galli,Front Office,,,E0001,2015-12-23,,active
+E0568,Tessa Zeller,IT Operations,,,E0010,2017-06-20,,active
+E0569,Sami Galli,HR,,,E0008,2019-08-16,,active
+E0570,Greta Keller,Back Office,,,E0003,2021-08-07,,active
+E0571,Adele Galli,Treasury,,,E0004,2022-11-13,,active
+E0572,Zeno Duval,Back Office,,,E0003,2016-08-15,,active
+E0573,Pablo Hoffer,Middle Office,Risk,2026-09-29,E0002,2017-03-13,,active
+E0574,Umar Weber,Back Office,,,E0003,2022-09-15,,active
+E0575,Mona Hoffer,IT Development,,,E0009,2018-10-22,,active
+E0576,Katia Jansen,IT Development,,,E0009,2020-09-23,,active
+E0577,Olga Rossi,Front Office,,,E0001,2017-09-21,,active
+E0578,Leo Jansen,IT Operations,,,E0010,2022-01-24,,active
+E0579,Leo Quintana,Finance,,,E0006,2015-02-06,,active
+E0580,Pablo Olsen,IT Development,,,E0009,2023-11-23,,active
+E0581,Zeno Perrin,Financial Control,,,E0007,2016-06-16,,active
+E0582,Katia Galli,Treasury,,,E0004,2020-11-03,,active
+E0583,Katia Novak,Financial Control,,,E0007,2024-06-26,,active
+E0584,Tessa Hoffer,IT Operations,,,E0010,2016-09-07,,active
+E0585,Elena Abadie,Back Office,,,E0003,2022-01-27,,active
+E0586,Sami Sorel,IT Development,,,E0009,2018-07-03,2026-01-31,terminated
+E0587,Zeno Novak,Risk,,,E0005,2021-09-08,,active
+E0588,Elena Galli,Middle Office,Risk,2026-06-18,E0002,2021-04-19,,active
+E0589,Hugo Moreau,Treasury,,,E0004,2018-08-11,,active
+E0590,Hugo Perrin,Financial Control,,,E0007,2018-10-28,,active
+E0591,Vera Vidal,Middle Office,,,E0002,2021-03-19,,active
+E0592,Ines Perrin,IT Development,,,E0009,2016-11-19,,active
+E0593,Vera Zeller,IT Development,,,E0009,2019-07-01,,active
+E0594,Olga Ferrand,Front Office,,,E0001,2016-10-12,,active
+E0595,Leo Ferrand,IT Development,,,E0009,2023-06-06,,active
+E0596,Zeno Rossi,Middle Office,,,E0002,2019-07-10,,active
+E0597,Felix Rossi,Treasury,,,E0004,2026-11-10,,active
+E0598,Bruno Quintana,Finance,,,E0006,2024-08-14,,active
+E0599,Carla Vidal,Back Office,,,E0003,2024-06-15,,active
+E0600,Adele Novak,Front Office,,,E0001,2023-06-16,,active
+E0601,Vera Hoffer,IT Development,,,E0009,2024-03-27,,active
+E0602,Yara Ekman,Middle Office,,,E0002,2024-11-23,,active
+E0603,Greta Quintana,Middle Office,,,E0002,2019-11-20,,active
+E0604,Leo Brandt,HR,,,E0008,2018-01-26,,active
+E0605,Vera Vidal,Back Office,,,E0003,2018-01-31,,active
+E0606,Pablo Vidal,IT Development,,,E0009,2019-07-12,,active
+E0607,Adele Abadie,Financial Control,,,E0007,2019-01-12,,active
+E0608,Sami Novak,Back Office,,,E0003,2024-11-12,,active
+E0609,Adele Quintana,Front Office,,,E0001,2016-11-24,,active
+E0610,Ines Rossi,IT Operations,,,E0010,2021-10-13,,active
+E0611,Adele Quintana,Front Office,,,E0001,2015-11-18,,active
+E0612,Yara Vidal,Financial Control,,,E0007,2020-03-03,,active
+E0613,Felix Duval,Risk,,,E0005,2014-09-14,,active
+E0614,Dario Quintana,Finance,HR,2026-05-23,E0006,2023-05-01,,active
+E0615,Hugo Galli,Financial Control,,,E0007,2018-01-18,,active
+E0616,Rania Ivanov,Finance,,,E0006,2015-11-09,,active
+E0617,Leo Ivanov,Risk,,,E0005,2016-01-31,,active
+E0618,Mona Castel,HR,,,E0008,2020-10-24,,active
+E0619,Mona Olsen,Front Office,,,E0001,2018-08-30,,active
+E0620,Hugo Weber,Back Office,Middle Office,2025-06-17,E0003,2022-06-19,,active
+E0621,Jonas Vidal,Financial Control,,,E0007,2015-09-18,,active
+E0622,Carla Urban,Back Office,,,E0003,2015-05-17,,active
+E0623,Vera Brandt,Finance,,,E0006,2023-12-14,,active
+E0624,Mona Moreau,Risk,,,E0005,2020-10-08,,active
+E0625,Sami Perrin,Risk,,,E0005,2024-05-15,,active
+E0626,Vera Abadie,Treasury,,,E0004,2017-02-12,,active
+E0627,Felix Castel,Financial Control,,,E0007,2019-05-24,,active
+E0628,Nils Urban,Back Office,,,E0003,2016-03-15,,active
+E0629,Katia Sorel,Financial Control,,,E0007,2015-05-18,,active
+E0630,Dario Quintana,Back Office,,,E0003,2014-09-10,,active
+E0631,Bruno Hoffer,Middle Office,,,E0002,2022-08-18,2026-05-15,terminated
+E0632,Yara Sorel,Front Office,,,E0001,2019-09-01,,active
+E0633,Ines Brandt,Middle Office,,,E0002,2014-08-20,,active
+E0634,Carla Vidal,Front Office,,,E0001,2014-08-14,,active
+E0635,Ines Rossi,Risk,,,E0005,2018-09-05,2025-08-11,terminated
+E0636,Wim Brandt,Finance,HR,2026-10-10,E0006,2022-12-27,,active
+E0637,Katia Abadie,Middle Office,,,E0002,2022-09-04,,active
+E0638,Tessa Ekman,Middle Office,,,E0002,2016-07-24,,active
+E0639,Yara Moreau,Risk,,,E0005,2024-02-19,,active
+E0640,Jonas Ferrand,Financial Control,,,E0007,2018-09-04,,active
+E0641,Hugo Sorel,IT Operations,,,E0010,2015-08-22,,active
+E0642,Mona Vidal,Risk,,,E0005,2014-12-11,,active
+E0643,Sami Keller,Back Office,,,E0003,2020-09-10,,active
+E0644,Zeno Ekman,Front Office,,,E0001,2016-02-19,,active
+E0645,Yara Zeller,Middle Office,,,E0002,2024-02-13,,active
+E0646,Rania Zeller,Middle Office,,,E0002,2021-02-13,,active
+E0647,Bruno Duval,Middle Office,,,E0002,2020-02-05,,active
+E0648,Hugo Castel,Front Office,,,E0001,2021-03-06,,active
+E0649,Umar Tanaka,Risk,,,E0005,2018-04-27,,active
+E0650,Mona Keller,Back Office,,,E0003,2024-08-31,2025-10-20,terminated
+E0651,Vera Ivanov,IT Operations,,,E0010,2016-03-18,,active
+E0652,Olga Perrin,Risk,,,E0005,2022-06-10,,active
+E0653,Leo Rossi,Financial Control,,,E0007,2020-10-15,,active
+E0654,Nils Ferrand,Front Office,,,E0001,2017-05-17,,active
+E0655,Tessa Vidal,IT Development,,,E0009,2020-09-26,,active
+E0656,Carla Tanaka,Risk,,,E0005,2021-09-08,,active
+E0657,Hugo Weber,IT Development,,,E0009,2024-03-04,,active
+E0658,Carla Ivanov,Finance,,,E0006,2023-04-09,,active
+E0659,Mona Weber,Treasury,,,E0004,2016-03-17,,active
+E0660,Vera Ekman,Treasury,,,E0004,2016-09-14,,active
+E0661,Mona Keller,Middle Office,,,E0002,2020-12-14,,active
+E0662,Dario Castel,Front Office,,,E0001,2024-12-09,,active
+E0663,Jonas Olsen,IT Operations,,,E0010,2020-12-17,,active
+E0664,Ines Duval,Risk,,,E0005,2023-07-07,,active
+E0665,Carla Ferrand,IT Development,,,E0009,2020-03-01,,active
+E0666,Olga Rossi,Back Office,,,E0003,2018-10-11,,active
+E0667,Rania Novak,Front Office,,,E0001,2023-11-03,,active
+E0668,Adele Castel,Finance,,,E0006,2021-01-11,,active
+E0669,Sami Castel,Front Office,,,E0001,2018-04-21,,active
+E0670,Umar Keller,Front Office,,,E0001,2015-04-25,,active
+E0671,Mona Abadie,Risk,,,E0005,2021-09-22,,active
+E0672,Nils Moreau,Back Office,,,E0003,2016-04-05,,active
+E0673,Carla Zeller,IT Operations,,,E0010,2014-11-22,,active
+E0674,Sami Hoffer,Front Office,,,E0001,2018-08-02,2025-11-14,terminated
+E0675,Rania Ferrand,HR,,,E0008,2017-04-24,,active
+E0676,Mona Ferrand,Treasury,Finance,2026-08-17,E0004,2023-06-11,,active
+E0677,Ines Jansen,HR,,,E0008,2021-12-27,,active
+E0678,Pablo Ekman,Middle Office,,,E0002,2024-04-15,,active
+E0679,Felix Novak,Risk,,,E0005,2021-11-26,2026-11-24,terminated
+E0680,Nils Jansen,Treasury,,,E0004,2019-07-27,,active
+E0681,Carla Lindt,Treasury,,,E0004,2022-03-06,,active
+E0682,Hugo Zeller,IT Development,,,E0009,2017-12-27,,active
+E0683,Pablo Tanaka,IT Operations,,,E0010,2018-01-31,,active
+E0684,Greta Olsen,Back Office,,,E0003,2023-10-19,,active
+E0685,Elena Jansen,Finance,,,E0006,2024-12-03,,active
+E0686,Mona Keller,Finance,,,E0006,2015-07-24,,active
+E0687,Umar Moreau,Financial Control,,,E0007,2015-12-25,,active
+E0688,Katia Olsen,IT Operations,,,E0010,2021-03-30,,active
+E0689,Nils Urban,Middle Office,,,E0002,2018-05-02,,active
+E0690,Elena Jansen,Middle Office,,,E0002,2021-05-27,2025-06-11,terminated
+E0691,Umar Weber,Finance,,,E0006,2022-09-30,,active
+E0692,Pablo Keller,Front Office,,,E0001,2023-01-03,2026-07-23,terminated
+E0693,Mona Keller,Middle Office,,,E0002,2021-09-24,,active
+E0694,Zeno Weber,Front Office,,,E0001,2017-11-25,,active
+E0695,Pablo Sorel,Front Office,,,E0001,2016-03-25,,active
+E0696,Hugo Keller,Treasury,,,E0004,2020-10-12,,active
+E0697,Ines Moreau,Finance,,,E0006,2020-11-26,,active
+E0698,Dario Sorel,Back Office,,,E0003,2022-10-04,,active
+E0699,Tessa Rossi,Middle Office,,,E0002,2022-12-25,,active
+E0700,Wim Rossi,Financial Control,,,E0007,2024-09-11,,active
+E0701,Zeno Olsen,Financial Control,,,E0007,2017-01-20,,active
+E0702,Greta Olsen,Treasury,,,E0004,2016-01-20,,active
+E0703,Jonas Weber,Financial Control,,,E0007,2024-03-22,,active
+E0704,Nils Vidal,IT Operations,,,E0010,2019-05-26,,active
+E0705,Elena Urban,HR,,,E0008,2021-08-08,,active
+E0706,Hugo Ivanov,Finance,,,E0006,2017-08-12,,active
+E0707,Elena Weber,Finance,,,E0006,2020-04-02,,active
+E0708,Mona Castel,IT Operations,,,E0010,2019-12-18,,active
+E0709,Umar Perrin,Treasury,,,E0004,2018-06-21,,active
+E0710,Mona Rossi,Risk,,,E0005,2019-04-26,2026-02-08,terminated
+E0711,Yara Novak,Finance,,,E0006,2018-11-26,,active
+E0712,Bruno Lindt,IT Development,,,E0009,2017-02-17,,active
+E0713,Sami Tanaka,IT Development,,,E0009,2017-11-04,,active
+E0714,Carla Duval,Front Office,,,E0001,2016-05-17,,active
+E0715,Hugo Vidal,Middle Office,,,E0002,2017-07-18,,active
+E0716,Leo Ferrand,Back Office,,,E0003,2017-09-28,,active
+E0717,Umar Brandt,Financial Control,,,E0007,2018-09-07,,active
+E0718,Vera Vidal,Risk,,,E0005,2017-09-29,,active
+E0719,Mona Keller,Back Office,,,E0003,2016-01-26,,active
+E0720,Nils Duval,Front Office,,,E0001,2024-11-17,,active
+E0721,Dario Ivanov,Financial Control,,,E0007,2022-07-05,,active
+E0722,Rania Zeller,Financial Control,,,E0007,2019-03-08,,active
+E0723,Sami Sorel,IT Operations,,,E0010,2017-04-15,,active
+E0724,Tessa Hoffer,Risk,,,E0005,2020-01-01,,active
+E0725,Leo Moreau,Risk,,,E0005,2019-10-22,,active
+E0726,Wim Sorel,Front Office,,,E0001,2017-04-03,,active
+E0727,Rania Ekman,Front Office,,,E0001,2021-02-17,,active
+E0728,Adele Perrin,Treasury,,,E0004,2023-10-29,,active
+E0729,Jonas Novak,Back Office,,,E0003,2014-09-04,,active
+E0730,Carla Duval,Middle Office,,,E0002,2015-09-04,,active
+E0731,Zeno Ekman,Front Office,,,E0001,2021-02-03,2026-12-15,active
+E0732,Jonas Keller,IT Operations,,,E0010,2019-11-22,,active
+E0733,Greta Quintana,IT Development,,,E0009,2019-08-01,,active
+E0734,Leo Perrin,Treasury,Finance,2026-04-29,E0004,2023-11-27,,active
+E0735,Olga Zeller,IT Operations,,,E0010,2017-03-09,,active
+E0736,Olga Keller,IT Operations,,,E0010,2024-03-30,,active
+E0737,Jonas Brandt,Finance,,,E0006,2015-11-30,2026-02-03,terminated
+E0738,Yara Duval,Back Office,Middle Office,2026-06-16,E0003,2024-09-29,,active
+E0739,Katia Urban,Front Office,,,E0001,2023-10-10,,active
+E0740,Wim Ferrand,HR,,,E0008,2016-09-10,,active
+E0741,Hugo Quintana,Risk,,,E0005,2023-01-16,,active
+E0742,Sami Ferrand,Finance,,,E0006,2021-04-15,,active
+E0743,Sami Novak,IT Development,,,E0009,2019-10-26,,active
+E0744,Hugo Moreau,Middle Office,,,E0002,2017-12-08,,active
+E0745,Felix Ferrand,Treasury,Finance,2025-07-21,E0004,2017-10-25,,active
+E0746,Wim Novak,Finance,,,E0006,2020-07-24,,active
+E0747,Adele Zeller,Middle Office,Risk,2026-10-21,E0002,2018-02-10,,active
+E0748,Greta Olsen,Front Office,,,E0001,2018-05-11,,active
+E0749,Nils Moreau,Back Office,,,E0003,2024-12-12,,active
+E0750,Yara Galli,Back Office,,,E0003,2022-09-10,,active
+E0751,Ines Weber,Finance,,,E0006,2015-12-06,,active
+E0752,Carla Sorel,IT Development,,,E0009,2023-11-10,,active
+E0753,Sami Ferrand,Back Office,,,E0003,2020-11-23,,active
+E0754,Katia Galli,Financial Control,,,E0007,2019-11-13,,active
+E0755,Dario Ivanov,Back Office,,,E0003,2017-06-23,,active
+E0756,Pablo Quintana,IT Operations,,,E0010,2017-10-31,,active
+E0757,Katia Tanaka,IT Development,,,E0009,2020-08-22,,active
+E0758,Umar Moreau,Risk,,,E0005,2018-06-01,,active
+E0759,Dario Lindt,Treasury,,,E0004,2021-01-19,2026-08-15,terminated
+E0760,Olga Tanaka,Back Office,,,E0003,2023-01-24,2025-10-13,terminated
+E0761,Wim Weber,Back Office,,,E0003,2016-01-08,,active
+E0762,Jonas Tanaka,IT Operations,,,E0010,2018-05-19,,active
+E0763,Carla Vidal,Back Office,,,E0003,2023-07-01,,active
+E0764,Katia Duval,Risk,,,E0005,2022-04-28,2026-08-14,terminated
+E0765,Jonas Duval,IT Operations,,,E0010,2022-12-12,,active
+E0766,Leo Weber,Finance,,,E0006,2023-05-31,,active
+E0767,Rania Moreau,Risk,,,E0005,2020-04-22,,active
+E0768,Umar Ekman,Treasury,,,E0004,2018-07-21,,active
+E0769,Mona Novak,Middle Office,,,E0002,2022-12-01,,active
+E0770,Pablo Urban,Back Office,,,E0003,2018-12-21,,active
+E0771,Yara Urban,HR,,,E0008,2023-01-21,,active
+E0772,Sami Ferrand,Finance,,,E0006,2019-07-05,,active
+E0773,Jonas Ekman,HR,,,E0008,2022-11-25,,active
+E0774,Katia Olsen,Middle Office,,,E0002,2018-01-19,,active
+E0775,Bruno Lindt,Risk,,,E0005,2024-11-21,,active
+E0776,Pablo Ekman,IT Operations,,,E0010,2022-10-23,,active
+E0777,Mona Rossi,Treasury,,,E0004,2019-05-01,,active
+E0778,Vera Perrin,Financial Control,,,E0007,2020-05-30,,active
+E0779,Wim Perrin,Front Office,,,E0001,2020-05-03,,active
+E0780,Yara Olsen,IT Operations,,,E0010,2019-07-09,,active
+E0781,Felix Castel,Finance,,,E0006,2018-08-29,,active
+E0782,Adele Hoffer,Middle Office,,,E0002,2021-09-21,,active
+E0783,Bruno Ivanov,Front Office,,,E0001,2022-06-24,2026-07-22,terminated
+E0784,Sami Jansen,Risk,,,E0005,2023-02-11,2025-08-28,terminated
+E0785,Olga Sorel,Risk,,,E0005,2016-09-02,2026-04-12,terminated
+E0786,Pablo Rossi,Middle Office,Front Office,2026-05-19,E0002,2019-04-09,,active
+E0787,Dario Sorel,IT Operations,,,E0010,2023-09-20,2026-01-14,terminated
+E0788,Ines Rossi,IT Development,,,E0009,2015-10-07,,active
+E0789,Leo Rossi,Treasury,,,E0004,2015-10-10,,active
+E0790,Bruno Zeller,Front Office,,,E0001,2020-01-19,,active
+E0791,Sami Galli,IT Development,,,E0009,2020-03-25,,active
+E0792,Dario Zeller,Risk,,,E0005,2015-09-10,2026-10-07,terminated
+E0793,Vera Hoffer,Financial Control,,,E0007,2021-08-29,,active
+E0794,Bruno Olsen,Risk,,,E0005,2022-01-19,,active
+E0795,Leo Castel,Back Office,,,E0003,2020-01-28,,active
+E0796,Dario Hoffer,IT Development,,,E0009,2022-08-24,,active
+E0797,Zeno Sorel,IT Operations,,,E0010,2017-04-09,,active
+E0798,Leo Weber,Middle Office,,,E0002,2018-02-26,,active
+E0799,Vera Novak,Risk,,,E0005,2023-02-20,,active
+E0800,Umar Ekman,Back Office,,,E0003,2016-03-13,,active
+E0801,Greta Galli,IT Operations,,,E0010,2015-12-19,,active
+E0802,Bruno Sorel,Risk,,,E0005,2021-01-24,,active
+E0803,Sami Ivanov,IT Development,,,E0009,2018-04-22,,active
+E0804,Sami Ferrand,IT Development,,,E0009,2021-05-15,2025-10-10,terminated
+E0805,Yara Jansen,Back Office,,,E0003,2021-10-02,,active
+E0806,Tessa Ivanov,Finance,HR,2026-09-16,E0006,2015-05-18,,active
+E0807,Rania Vidal,Treasury,,,E0004,2015-11-10,,active
+E0808,Dario Ekman,IT Operations,,,E0010,2016-08-02,,active
+E0809,Nils Brandt,Middle Office,Risk,2025-11-09,E0002,2021-11-21,,active
+E0810,Vera Ekman,IT Development,,,E0009,2017-02-17,,active
+E0811,Elena Hoffer,Back Office,,,E0003,2023-05-11,,active
+E0812,Yara Keller,Back Office,,,E0003,2015-09-16,,active
+E0813,Hugo Vidal,Finance,,,E0006,2020-08-05,,active
+E0814,Pablo Ekman,IT Operations,,,E0010,2018-07-10,,active
+E0815,Vera Ivanov,Risk,,,E0005,2017-12-16,,active
+E0816,Nils Moreau,Front Office,,,E0001,2019-12-06,,active
+E0817,Carla Urban,Risk,,,E0005,2016-02-02,,active
+E0818,Carla Moreau,Back Office,,,E0003,2019-03-21,,active
+E0819,Zeno Ivanov,Risk,,,E0005,2017-03-17,,active
+E0820,Leo Olsen,Risk,,,E0005,2019-07-11,,active
+E0821,Katia Sorel,Treasury,,,E0004,2024-12-20,,active
+E0822,Zeno Castel,Back Office,,,E0003,2016-10-20,,active
+E0823,Olga Urban,Middle Office,,,E0002,2017-07-20,,active
+E0824,Yara Lindt,Financial Control,,,E0007,2015-06-19,,active
+E0825,Carla Rossi,Finance,,,E0006,2020-07-15,,active
+E0826,Greta Novak,Middle Office,,,E0002,2015-10-01,,active
+E0827,Greta Perrin,Finance,HR,2026-10-30,E0006,2021-12-27,,active
+E0828,Katia Jansen,Front Office,,,E0001,2021-03-18,,active
+E0829,Sami Sorel,Financial Control,,,E0007,2023-07-15,,active
+E0830,Tessa Perrin,Financial Control,,,E0007,2016-02-28,2026-09-06,terminated
+E0831,Katia Vidal,IT Development,,,E0009,2016-06-13,,active
+E0832,Bruno Brandt,Treasury,Back Office,2026-08-18,E0004,2023-11-19,,active
+E0833,Vera Olsen,Finance,,,E0006,2024-10-25,,active
+E0834,Dario Ferrand,IT Development,,,E0009,2020-01-19,,active
+E0835,Olga Abadie,IT Operations,,,E0010,2020-03-14,,active
+E0836,Greta Weber,Risk,,,E0005,2014-10-20,,active
+E0837,Elena Urban,Front Office,,,E0001,2021-08-12,,active
+E0838,Felix Ivanov,Risk,,,E0005,2023-12-14,,active
+E0839,Vera Lindt,Finance,,,E0006,2022-03-11,,active
+E0840,Carla Lindt,IT Development,,,E0009,2017-07-19,,active
+E0841,Vera Ferrand,IT Development,,,E0009,2024-06-01,,active
+E0842,Mona Urban,Treasury,,,E0004,2021-07-28,2025-04-17,terminated
+E0843,Zeno Weber,Middle Office,Risk,2025-04-18,E0002,2016-07-12,,active
+E0844,Hugo Novak,Treasury,,,E0004,2017-08-25,,active
+E0845,Carla Weber,Financial Control,,,E0007,2023-12-07,,active
+E0846,Adele Galli,Back Office,,,E0003,2019-08-26,,active
+E0847,Carla Ekman,Treasury,Finance,2025-10-02,E0004,2018-05-05,,active
+E0848,Hugo Quintana,Front Office,,,E0001,2017-05-16,,active
+E0849,Olga Abadie,Treasury,,,E0004,2024-11-27,,active
+E0850,Yara Keller,IT Operations,,,E0010,2015-11-02,,active
+E0851,Dario Novak,Back Office,,,E0003,2017-03-20,,active
+E0852,Elena Perrin,Financial Control,,,E0007,2024-03-15,2025-07-10,terminated
+E0853,Hugo Moreau,Finance,,,E0006,2023-12-31,,active
+E0854,Zeno Duval,IT Development,,,E0009,2023-11-04,,active
+E0855,Katia Lindt,IT Development,,,E0009,2015-02-13,2026-09-17,terminated
+E0856,Jonas Ekman,IT Development,,,E0009,2020-09-15,,active
+E0857,Elena Urban,Back Office,,,E0003,2017-05-28,,active
+E0858,Elena Castel,Back Office,,,E0003,2019-01-19,,active
+E0859,Tessa Abadie,Financial Control,,,E0007,2018-02-26,,active
+E0860,Vera Ferrand,HR,,,E0008,2020-01-24,2026-11-18,terminated
+E0861,Leo Zeller,IT Development,,,E0009,2022-08-11,,active
+E0862,Vera Zeller,Front Office,,,E0001,2023-04-20,,active
+E0863,Nils Tanaka,Front Office,,,E0001,2017-04-19,,active
+E0864,Olga Galli,Finance,,,E0006,2024-01-10,,active
+E0865,Dario Ekman,IT Operations,,,E0010,2016-07-23,,active
+E0866,Dario Sorel,IT Operations,,,E0010,2016-10-23,,active
+E0867,Mona Lindt,Financial Control,,,E0007,2020-03-08,,active
+E0868,Katia Ekman,Treasury,,,E0004,2022-03-22,,active
+E0869,Ines Urban,Front Office,,,E0001,2024-01-20,2025-12-15,terminated
+E0870,Hugo Rossi,Finance,,,E0006,2018-04-05,2025-10-20,terminated
+E0871,Umar Zeller,IT Development,,,E0009,2018-03-09,,active
+E0872,Jonas Weber,Treasury,,,E0004,2024-09-12,,active
+E0873,Wim Jansen,Financial Control,,,E0007,2022-09-11,2026-02-09,terminated
+E0874,Rania Tanaka,IT Development,,,E0009,2019-04-14,2025-09-24,terminated
+E0875,Greta Zeller,Front Office,,,E0001,2020-08-09,,active
+E0876,Jonas Urban,Finance,HR,2025-09-13,E0006,2024-05-21,,active
+E0877,Hugo Perrin,Back Office,,,E0003,2020-09-02,2026-04-09,terminated
+E0878,Dario Hoffer,Back Office,,,E0003,2019-05-25,,active
+E0879,Vera Tanaka,Front Office,,,E0001,2024-03-15,,active
+E0880,Rania Abadie,Risk,,,E0005,2020-12-12,,active
+E0881,Katia Ekman,Middle Office,Risk,2026-03-21,E0002,2020-08-29,,active
+E0882,Tessa Novak,HR,,,E0008,2020-11-25,,active
+E0883,Sami Vidal,Middle Office,,,E0002,2023-01-23,,active
+E0884,Pablo Castel,Front Office,,,E0001,2024-10-23,,active
+E0885,Tessa Castel,IT Development,,,E0009,2024-11-04,,active
+E0886,Ines Galli,Treasury,Finance,2025-05-18,E0004,2024-07-20,,active
+E0887,Bruno Moreau,Middle Office,,,E0002,2019-04-26,,active
+E0888,Jonas Urban,IT Development,,,E0009,2017-01-03,,active
+E0889,Rania Novak,Front Office,,,E0001,2020-04-01,,active
+E0890,Yara Moreau,Treasury,,,E0004,2024-01-28,,active
+E0891,Vera Rossi,Middle Office,,,E0002,2018-12-20,,active
+E0892,Umar Ekman,Middle Office,,,E0002,2021-11-20,,active
+E0893,Carla Jansen,Middle Office,Front Office,2026-09-12,E0002,2024-02-11,,active
+E0894,Rania Galli,IT Development,,,E0009,2015-12-09,,active
+E0895,Elena Rossi,IT Development,,,E0009,2021-05-02,,active
+E0896,Mona Sorel,Finance,,,E0006,2017-11-19,2026-02-11,terminated
+E0897,Vera Vidal,Front Office,,,E0001,2017-10-14,,active
+E0898,Carla Jansen,Treasury,,,E0004,2017-03-01,,active
+E0899,Nils Zeller,Back Office,,,E0003,2015-07-04,,active
+E0900,Hugo Brandt,Finance,,,E0006,2026-11-10,,active
+E0901,Carla Novak,Finance,,,E0006,2023-09-12,,active
+E0902,Olga Tanaka,Treasury,,,E0004,2018-03-04,,active
+E0903,Bruno Jansen,Middle Office,,,E0002,2017-07-12,,active
+E0904,Zeno Vidal,IT Development,,,E0009,2016-09-10,,active
+E0905,Felix Duval,Middle Office,,,E0002,2024-11-09,,active
+E0906,Yara Ekman,Back Office,,,E0003,2017-02-17,,active
+E0907,Adele Ferrand,Middle Office,Risk,2026-07-09,E0002,2019-06-07,,active
+E0908,Leo Quintana,Middle Office,,,E0002,2019-03-14,,active
+E0909,Zeno Ivanov,Finance,,,E0006,2023-02-16,,active
+E0910,Leo Ekman,Finance,,,E0006,2016-08-03,,active
+E0911,Ines Zeller,IT Operations,,,E0010,2015-01-22,2025-11-17,terminated
+E0912,Dario Abadie,Back Office,,,E0003,2021-03-29,,active
+E0913,Nils Ivanov,IT Operations,,,E0010,2019-02-15,,active
+E0914,Carla Ivanov,Finance,,,E0006,2017-01-04,,active
+E0915,Tessa Urban,Back Office,,,E0003,2024-02-19,2026-07-02,terminated
+E0916,Pablo Olsen,Risk,,,E0005,2019-04-09,,active
+E0917,Leo Brandt,Financial Control,,,E0007,2019-05-25,,active
+E0918,Tessa Ferrand,Financial Control,,,E0007,2020-11-15,,active
+E0919,Felix Ivanov,Front Office,,,E0001,2016-04-29,2025-07-10,terminated
+E0920,Dario Sorel,Finance,,,E0006,2017-06-09,,active
+E0921,Zeno Duval,Risk,,,E0005,2022-06-09,,active
+E0922,Zeno Quintana,IT Development,,,E0009,2024-12-20,,active
+E0923,Bruno Abadie,Back Office,,,E0003,2022-04-04,2025-04-29,terminated
+E0924,Bruno Perrin,Finance,HR,2026-06-23,E0006,2020-12-01,,active
+E0925,Mona Ekman,Finance,,,E0006,2022-12-28,,active
+E0926,Bruno Rossi,Back Office,,,E0003,2015-12-29,,active
+E0927,Yara Zeller,Finance,,,E0006,2017-08-24,,active
+E0928,Nils Hoffer,Finance,,,E0006,2021-05-22,,active
+E0929,Hugo Novak,Finance,,,E0006,2014-09-23,,active
+E0930,Zeno Keller,Financial Control,,,E0007,2021-12-15,,active
+E0931,Carla Sorel,Finance,,,E0006,2020-10-25,,active
+E0932,Dario Quintana,IT Development,,,E0009,2017-06-13,,active
+E0933,Bruno Ferrand,Financial Control,Finance,2026-01-27,E0007,2022-06-30,,active
+E0934,Rania Brandt,IT Development,,,E0009,2020-07-02,,active
+E0935,Carla Olsen,Financial Control,Finance,2026-10-30,E0007,2015-04-15,,active
+E0936,Jonas Jansen,Treasury,Back Office,2026-10-21,E0004,2021-04-30,,active
+E0937,Carla Rossi,Treasury,,,E0004,2019-11-17,,active
+E0938,Adele Lindt,Finance,,,E0006,2022-10-01,,active
+E0939,Jonas Sorel,Financial Control,,,E0007,2016-03-14,,active
+E0940,Jonas Zeller,Front Office,,,E0001,2018-01-06,,active
+E0941,Hugo Olsen,Back Office,,,E0003,2020-11-13,,active
+E0942,Tessa Perrin,Financial Control,,,E0007,2016-05-02,,active
+E0943,Greta Zeller,Middle Office,,,E0002,2014-11-25,,active
+E0944,Sami Hoffer,Front Office,,,E0001,2023-04-24,,active
+E0945,Adele Novak,Risk,,,E0005,2024-09-24,,active
+E0946,Hugo Rossi,IT Operations,,,E0010,2021-02-11,,active
+E0947,Vera Weber,Risk,,,E0005,2015-02-28,,active
+E0948,Adele Keller,IT Development,,,E0009,2024-12-25,,active
+E0949,Wim Moreau,IT Development,,,E0009,2015-06-24,,active
+E0950,Zeno Zeller,Middle Office,,,E0002,2021-07-20,,active
+E0951,Dario Galli,IT Development,,,E0009,2019-01-21,,active
+E0952,Hugo Novak,Risk,,,E0005,2019-06-25,,active
+E0953,Bruno Ekman,IT Development,,,E0009,2017-01-07,,active
+E0954,Ines Castel,Financial Control,,,E0007,2024-07-04,,active
+E0955,Hugo Quintana,Back Office,,,E0003,2020-05-14,,active
+E0956,Yara Lindt,Front Office,,,E0001,2019-11-10,,active
+E0957,Zeno Castel,IT Operations,,,E0010,2018-06-27,,active
+E0958,Dario Quintana,Front Office,,,E0001,2023-07-03,,active
+E0959,Vera Moreau,IT Operations,,,E0010,2024-02-28,,active
+E0960,Tessa Sorel,IT Development,,,E0009,2024-04-19,,active
+E0961,Nils Vidal,Financial Control,,,E0007,2023-07-14,,active
+E0962,Hugo Jansen,IT Operations,,,E0010,2022-01-26,,active
+E0963,Katia Moreau,IT Operations,,,E0010,2017-02-20,,active
+E0964,Zeno Keller,IT Development,,,E0009,2021-06-07,2025-12-19,terminated
+E0965,Olga Ivanov,Back Office,,,E0003,2022-05-19,,active
+E0966,Carla Galli,HR,,,E0008,2023-06-22,2025-05-13,terminated
+E0967,Tessa Duval,Front Office,,,E0001,2023-04-04,,active
+E0968,Dario Ferrand,Risk,,,E0005,2019-12-16,,active
+E0969,Olga Keller,Treasury,,,E0004,2020-06-09,,active
+E0970,Dario Rossi,Finance,,,E0006,2020-12-24,,active
+E0971,Greta Olsen,Finance,,,E0006,2021-07-17,,active
+E0972,Olga Ivanov,Treasury,Finance,2026-08-27,E0004,2015-06-10,,active
+E0973,Dario Castel,IT Development,,,E0009,2023-03-26,,active
+E0974,Wim Jansen,IT Operations,,,E0010,2015-09-25,,active
+E0975,Yara Weber,Front Office,,,E0001,2018-03-26,,active
+E0976,Bruno Galli,Middle Office,,,E0002,2015-08-17,,active
+E0977,Katia Ekman,Front Office,,,E0001,2023-12-23,,active
+E0978,Yara Hoffer,IT Development,,,E0009,2021-01-03,,active
+E0979,Mona Quintana,Middle Office,Risk,2026-10-30,E0002,2024-06-13,,active
+E0980,Wim Jansen,IT Development,,,E0009,2022-01-30,,active
+E0981,Felix Abadie,Middle Office,,,E0002,2020-06-18,,active
+E0982,Olga Rossi,Middle Office,Front Office,2026-10-30,E0002,2016-08-10,,active
+E0983,Sami Hoffer,IT Development,,,E0009,2023-12-09,,active
+E0984,Olga Duval,IT Development,,,E0009,2015-12-26,,active
+E0985,Elena Duval,Back Office,,,E0003,2024-11-12,,active
+E0986,Bruno Hoffer,Back Office,,,E0003,2023-07-14,,active
+E0987,Greta Moreau,Front Office,,,E0001,2020-10-28,,active
+E0988,Wim Urban,IT Operations,,,E0010,2017-10-08,,active
+E0989,Carla Sorel,Back Office,,,E0003,2018-06-05,,active
+E0990,Ines Castel,Risk,,,E0005,2024-10-02,2025-10-03,terminated
+E0991,Carla Galli,Front Office,,,E0001,2014-11-17,,active
+E0992,Vera Olsen,IT Development,,,E0009,2015-12-04,,active
+E0993,Elena Castel,Front Office,,,E0001,2014-11-06,,active
+E0994,Katia Duval,Treasury,,,E0004,2024-07-09,,active
+E0995,Olga Brandt,Finance,,,E0006,2023-02-11,2026-04-15,terminated
+E0996,Tessa Novak,Financial Control,,,E0007,2015-10-14,,active
+E0997,Zeno Moreau,IT Operations,,,E0010,2019-06-08,,active
+E0998,Adele Moreau,Treasury,,,E0004,2017-05-03,,active
+E0999,Nils Ferrand,Financial Control,,,E0007,2021-01-11,,active
+E1000,Greta Ferrand,Front Office,,,E0001,2021-11-30,,active

@@ -1,0 +1,39 @@
+department,application,role
+Front Office,Trade Capture,TRADE_ENTER
+Front Office,Trade Capture,TRADE_VIEW
+Front Office,Risk Limits,LIMIT_VIEW
+Front Office,Reporting Portal,REPORT_VIEW
+Middle Office,Trade Capture,TRADE_VALIDATE
+Middle Office,Trade Capture,TRADE_VIEW
+Middle Office,Settlement,SETTLEMENT_VIEW
+Middle Office,Reporting Portal,REPORT_VIEW
+Back Office,Settlement,TRADE_SETTLE
+Back Office,Settlement,SETTLEMENT_VIEW
+Back Office,Payments,PAYMENT_CREATE
+Back Office,Reporting Portal,REPORT_VIEW
+Treasury,Payments,PAYMENT_APPROVE
+Treasury,Payments,PAYMENT_VIEW
+Treasury,General Ledger,LEDGER_VIEW
+Treasury,Reporting Portal,REPORT_VIEW
+Risk,Risk Limits,LIMIT_MODIFY
+Risk,Risk Limits,LIMIT_VIEW
+Risk,Trade Capture,TRADE_VIEW
+Risk,Reporting Portal,REPORT_VIEW
+Finance,General Ledger,JOURNAL_POST
+Finance,General Ledger,LEDGER_VIEW
+Finance,Payments,PAYMENT_VIEW
+Finance,Reporting Portal,REPORT_VIEW
+Financial Control,General Ledger,JOURNAL_APPROVE
+Financial Control,General Ledger,LEDGER_VIEW
+Financial Control,Reporting Portal,REPORT_VIEW
+HR,HR Records,HR_EDIT
+HR,HR Records,HR_VIEW
+HR,Reporting Portal,REPORT_VIEW
+IT Development,Software Delivery,CODE_WRITE
+IT Development,Software Delivery,PIPELINE_VIEW
+IT Development,Reporting Portal,REPORT_VIEW
+IT Operations,Software Delivery,PROD_DEPLOY
+IT Operations,Software Delivery,PIPELINE_VIEW
+IT Operations,HR Records,APP_ADMIN
+IT Operations,Payments,APP_ADMIN
+IT Operations,Reporting Portal,REPORT_VIEW

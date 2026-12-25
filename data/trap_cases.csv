@@ -1,0 +1,59 @@
+control_id,anomaly_key,reason
+C01,A02496,leaver account already disabled
+C01,A02497,leaver account already disabled
+C01,A02498,leaver account already disabled
+C01,A02153,leaver account already disabled
+C01,A02154,leaver account already disabled
+C01,A02506,leaver account already disabled
+C01,A02507,leaver account already disabled
+C01,A02508,leaver account already disabled
+C01,A02383,leaver account already disabled
+C01,A02384,leaver account already disabled
+C01,A02011,leaver account already disabled
+C01,A02012,leaver account already disabled
+C01,A02013,leaver account already disabled
+C03,E0619|SOD-01,valid SoD exception
+C03,E0386|SOD-02,valid SoD exception
+C03,E0899|SOD-03,valid SoD exception
+C03,E0929|SOD-04,valid SoD exception
+C03,E0101|SOD-05,valid SoD exception
+C03,E0213|SOD-06,valid SoD exception
+C01,A00302,departure not effective yet
+C01,A00303,departure not effective yet
+C04,A00582,last login exactly at the limit
+C04,A01629,new account not used yet
+C04,A01630,new account not used yet
+C04,A01631,new account not used yet
+C02,A01204,transfer within the grace period
+C01,A01995,departure not effective yet
+C01,A01996,departure not effective yet
+C01,A01997,departure not effective yet
+C04,A00566,last login exactly at the limit
+C04,A00071,new account not used yet
+C04,A00072,new account not used yet
+C04,A00073,new account not used yet
+C02,A00649,transfer within the grace period
+C01,A01475,departure not effective yet
+C01,A01476,departure not effective yet
+C01,A01477,departure not effective yet
+C04,A01508,last login exactly at the limit
+C04,A00470,new account not used yet
+C04,A00471,new account not used yet
+C04,A00472,new account not used yet
+C02,A00295,transfer within the grace period
+C01,A00369,departure not effective yet
+C01,A00370,departure not effective yet
+C01,A00371,departure not effective yet
+C04,A01048,last login exactly at the limit
+C04,A02454,new account not used yet
+C04,A02455,new account not used yet
+C04,A02456,new account not used yet
+C02,A00056,transfer within the grace period
+C01,A00467,departure not effective yet
+C01,A00468,departure not effective yet
+C01,A00469,departure not effective yet
+C04,A02111,last login exactly at the limit
+C04,A01344,new account not used yet
+C04,A01345,new account not used yet
+C04,A01346,new account not used yet
+C02,A00364,transfer within the grace period

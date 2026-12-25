@@ -1,0 +1,9 @@
+application,description,criticality
+Trade Capture,Entry and validation of trades,3
+Settlement,Settlement of validated trades,3
+Payments,Creation and approval of outgoing payments,3
+General Ledger,Accounting entries and closing,3
+Software Delivery,Source code and production deployments,3
+Risk Limits,Trading limits by desk and by trader,2
+HR Records,Employee files,2
+Reporting Portal,Read-only management reports,1

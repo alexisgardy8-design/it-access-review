@@ -1,0 +1,56 @@
+# Central configuration: every threshold, weight and date used by the tool.
+
+audit_date: 2026-11-30
+random_seed: 42
+
+paths:
+  data: data
+  output: output
+  sod_rules: config/sod_rules.csv
+  role_model: config/role_model.csv
+
+# A finding is raised only when the number of days is STRICTLY greater.
+thresholds:
+  mover_grace_days: 30
+  dormant_days: 90
+
+scoring:
+  control_weights:        # 1 (low) to 5 (high)
+    C01: 5
+    C02: 3
+    C03: 5
+    C04: 2
+    C05: 4
+    C06: 4
+  aggravating_bonus: 3    # added once, if an aggravating factor applies
+  severity_thresholds:    # minimum score for each level, anything below is Low
+    Critical: 15
+    High: 10
+    Medium: 5
+
+# Days allowed for remediation, counted from the audit date.
+remediation_days:
+  Critical: 15
+  High: 30
+  Medium: 90
+  Low: 180
+
+# Fictional population and number of anomalies injected on purpose.
+generation:
+  employees: 1000
+  healthy_leavers: 60
+  healthy_movers: 40
+  service_accounts: 40
+  anomalies:
+    leavers: 12
+    leavers_with_login_after_departure: 6
+    movers_per_department_pair: 4
+    sod_conflicts_per_rule: 3
+    sod_expired_exceptions_per_rule: 1
+    dormant_accounts: 45
+    never_used_accounts: 15
+    dormant_privileged_accounts: 4
+    privileged_without_mfa: 14
+    orphan_personal_accounts: 8
+    orphan_service_accounts: 9
+  traps_per_type: 5

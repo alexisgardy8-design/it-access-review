@@ -1,0 +1,7 @@
+rule_id,description,application_a,role_a,application_b,role_b
+SOD-01,Enter and validate a trade,Trade Capture,TRADE_ENTER,Trade Capture,TRADE_VALIDATE
+SOD-02,Enter and settle a trade,Trade Capture,TRADE_ENTER,Settlement,TRADE_SETTLE
+SOD-03,Create and approve a payment,Payments,PAYMENT_CREATE,Payments,PAYMENT_APPROVE
+SOD-04,Post and approve a journal entry,General Ledger,JOURNAL_POST,General Ledger,JOURNAL_APPROVE
+SOD-05,Trade and modify own risk limits,Trade Capture,TRADE_ENTER,Risk Limits,LIMIT_MODIFY
+SOD-06,Write code and deploy it to production,Software Delivery,CODE_WRITE,Software Delivery,PROD_DEPLOY
